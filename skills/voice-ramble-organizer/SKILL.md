@@ -1,6 +1,6 @@
 ---
 name: voice-ramble-organizer
-description: Turns voice rambles and brain dumps into clean plans, memos or emails, flagging contradictions. Use automatically when a message looks dictated: filler words, run-ons, self-corrections.
+description: "Turns voice rambles and brain dumps into clean plans, memos or emails, flagging contradictions. Use automatically when a message looks dictated: filler words, run-ons, self-corrections."
 ---
 
 # Voice Ramble Organizer

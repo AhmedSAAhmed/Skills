@@ -22,6 +22,17 @@ Each skill ships in two formats:
 
 ## How to install any skill
 
+### One command (Claude Code, Cursor, Antigravity, Gemini CLI, Codex and 40+ coding agents)
+```bash
+npx skills add AhmedSAAhmed/Skills
+```
+It detects which agents you have and asks where to install. To install one skill globally for Claude Code:
+```bash
+npx skills add AhmedSAAhmed/Skills --skill voice-ramble-organizer -g -a claude-code
+```
+Uses the open [skills CLI](https://github.com/vercel-labs/skills). Requires Node.js.
+
+
 ### Claude (claude.ai, desktop, mobile)
 1. Go to [Releases](https://github.com/AhmedSAAhmed/Skills/releases) and download the zip for the skill you want (each skill has its own release tag, for example `voice-ramble-organizer-v1.0`).
 2. In Claude, go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**.

@@ -61,6 +61,13 @@ Rules it follows:
 
 ## Install the skill or prompt
 
+### One command (Claude Code, Cursor, Antigravity, Gemini CLI, Codex and 40+ coding agents)
+```bash
+npx skills add AhmedSAAhmed/Skills --skill voice-ramble-organizer
+```
+Add `-g` to install it for all your projects. Uses the open [skills CLI](https://github.com/vercel-labs/skills). Requires Node.js.
+
+
 ### Claude (claude.ai, desktop, mobile)
 1. Download `voice-ramble-organizer.zip` (tag `voice-ramble-organizer-v1.0`) from the [Releases](https://github.com/AhmedSAAhmed/Skills/releases) page.
 2. In Claude, go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**.
