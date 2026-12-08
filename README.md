@@ -6,7 +6,7 @@ A growing collection of free, open-source **AI skills** that turn everyday work 
 
 Each skill ships in two formats:
 - **`SKILL.md`**: the open skill format, for Claude, Claude Code and SKILL.md-compatible agents
-- **`universal-prompt.md`**: the same instructions as a plain prompt, for ChatGPT Custom GPTs, Gemini Gems and any other AI
+- **`universal-prompt.md`**: the same instructions as a plain prompt, for any AI that does not support skills yet
 
 ---
 
@@ -44,11 +44,22 @@ git clone https://github.com/AhmedSAAhmed/Skills.git
 cp -r Skills/skills/<skill-name> ~/.claude/skills/
 ```
 
-### ChatGPT, Gemini and other AIs
-Open the skill's folder, copy its `universal-prompt.md`, and paste it into:
-- **ChatGPT:** a Custom GPT's Instructions, or a Project's instructions
-- **Gemini:** a Gem's instructions
-- **Anything else:** the system prompt, or the start of a new chat
+### ChatGPT
+ChatGPT now supports skills directly (custom GPTs are being retired in favor of plugins and skills).
+1. Download the skill's zip from [Releases](https://github.com/AhmedSAAhmed/Skills/releases).
+2. In ChatGPT, open **Plugins** in the sidebar, go to the **Skills** tab, select **Create**, then **Upload from your computer**.
+
+Skills availability depends on your ChatGPT plan. If you don't see the Skills tab, paste the skill's `universal-prompt.md` into a Project's instructions or at the start of a chat.
+
+### Gemini
+Gemini now supports skills directly (Gems have been replaced by skills).
+1. Open the **Skills** page in the Gemini app or at gemini.google.com.
+2. Select **Add**, then upload the skill, or choose **Create manually** and paste the contents of the skill's `universal-prompt.md`.
+
+Skills availability depends on your Google account and plan.
+
+### Any other AI
+Paste the skill's `universal-prompt.md` as the system prompt, or at the start of a new chat.
 
 ---
 

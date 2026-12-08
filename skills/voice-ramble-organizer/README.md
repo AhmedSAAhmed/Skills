@@ -81,13 +81,17 @@ git clone https://github.com/AhmedSAAhmed/Skills.git
 cp -r Skills/skills/voice-ramble-organizer ~/.claude/skills/
 ```
 
-### ChatGPT (Custom GPT or Project)
-1. Create a Custom GPT, or open a ChatGPT Project.
-2. Paste the contents of [`universal-prompt.md`](universal-prompt.md) into its **Instructions**.
+### ChatGPT (Skills)
+1. Download `voice-ramble-organizer.zip` from [Releases](https://github.com/AhmedSAAhmed/Skills/releases).
+2. In ChatGPT, open **Plugins** in the sidebar, go to the **Skills** tab, select **Create**, then **Upload from your computer**.
 
-### Google Gemini (Gem)
-1. Create a new **Gem**.
-2. Paste the contents of [`universal-prompt.md`](universal-prompt.md) into its instructions.
+> Custom GPTs are being retired in favor of plugins and skills. Skills availability depends on your ChatGPT plan. No Skills tab? Paste [`universal-prompt.md`](universal-prompt.md) into a Project's instructions or at the start of a chat.
+
+### Google Gemini (Skills)
+1. Open the **Skills** page in the Gemini app or at gemini.google.com.
+2. Select **Add**, then upload the skill, or choose **Create manually** and paste the contents of [`universal-prompt.md`](universal-prompt.md).
+
+> Gems have been replaced by skills in Gemini. Skills availability depends on your Google account and plan.
 
 ### Any other AI assistant or agent
 - Agents that support the `SKILL.md` format: load this folder (`skills/voice-ramble-organizer/`).
@@ -154,13 +158,13 @@ Any speech-to-text tool works. The skill fixes transcription errors, so you don'
 ## FAQ
 
 ### How do I turn a voice note into organized text with AI?
-Install this skill in Claude, or paste the universal prompt into ChatGPT or Gemini. Then dictate or paste your voice note transcript. You get a structured draft plus a list of contradictions and open questions.
+Install this skill in Claude, ChatGPT or Gemini (all three support skills), or paste the universal prompt into any other AI. Then dictate or paste your voice note transcript. You get a structured draft plus a list of contradictions and open questions.
 
 ### What is the best prompt to organize a messy voice dictation?
 The full prompt is in [`universal-prompt.md`](universal-prompt.md). What makes it different from a basic "clean this up" prompt: it separates self-corrections from real contradictions, refuses to add new ideas, and ends with the single weakest point of your draft.
 
 ### Does it work with ChatGPT and Gemini, or only Claude?
-All three. Claude uses the `SKILL.md` file. ChatGPT, Gemini and other assistants use the same instructions as a plain prompt.
+All three. Claude, ChatGPT and Gemini all support the `SKILL.md` skill format now, so you can upload the same skill to each. If your plan does not include skills, use `universal-prompt.md` as a plain prompt instead.
 
 ### Can it turn a brain dump into a project plan?
 Yes. Say "turn this into a plan" and it orders your ideas into goal, context, steps, owners and risks. It only adds owners and timing if you said them.
@@ -169,7 +173,7 @@ Yes. Say "turn this into a plan" and it orders your ideas into goal, context, st
 Yes. It replies in the language you spoke. If you mix languages, it keeps your dominant language and the terms you used on purpose in the other.
 
 ### Does it launch automatically when I use voice?
-Your AI only receives text, so it can't know you spoke. Instead, it detects what dictated text looks like (filler words, run-ons, self-corrections) and activates on its own. For 100% reliability, use a dedicated Claude Project, Custom GPT or Gemini Gem just for rambles.
+Your AI only receives text, so it can't know you spoke. Instead, it detects what dictated text looks like (filler words, run-ons, self-corrections) and activates on its own. For 100% reliability, use a dedicated Claude Project or ChatGPT Project just for rambles.
 
 ### Will the AI change my ideas or add its own?
 No. That is the core rule. It fixes order, repetition and transcription errors only. Anything it is unsure about is flagged, not guessed.
@@ -184,7 +188,7 @@ Yes. MIT licensed, free for personal and commercial use.
 ```
 skills/voice-ramble-organizer/
 ├── SKILL.md              # the skill (Claude, Claude Code, SKILL.md-compatible agents)
-├── universal-prompt.md   # same instructions as a plain prompt (ChatGPT, Gemini, others)
+├── universal-prompt.md   # same instructions as a plain prompt (for any AI without skills support)
 └── README.md             # this page
 ```
 

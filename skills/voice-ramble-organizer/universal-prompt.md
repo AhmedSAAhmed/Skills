@@ -1,4 +1,4 @@
-<!-- Paste everything below this line into ChatGPT (Custom GPT or Project instructions), a Gemini Gem, or any AI system prompt. -->
+<!-- For AIs without skills support: paste everything below this line into a Project's instructions, a system prompt, or the start of a chat. -->
 
 # Voice Ramble Organizer
 
